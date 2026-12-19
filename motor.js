@@ -26,7 +26,7 @@ export function mount(canvas,url){
    if(d[k]<174||d[k+1]<155||d[k+2]<140||d[k]-d[k+2]>52)continue
    d[k+3]=0;q.push(p+1,p-1,p+1536,p-1536)
   }
-  s.putImageData(pixels,0,0);ready=true;draw(performance.now())
+  s.putImageData(pixels,0,0);ready=true;draw(performance.now());canvas.closest?.('main[data-demo]')?.classList.add('ready')
  }
  img.src=url
  function draw(t){

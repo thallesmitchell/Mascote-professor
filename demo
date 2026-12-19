@@ -1,9 +1,17 @@
 <!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Professor</title>
 <style>
 body{margin:0;background:#f6f3ec;color:#123d39;font:16px system-ui;text-align:center}main{max-width:680px;margin:auto;padding:24px 12px}h1{font:normal 38px Georgia;margin:8px}button{cursor:pointer;background:white;color:inherit;border:1px solid #dddcd3;border-radius:14px;font:500 14px system-ui;padding:13px 4px}#pet{background:none;border:0;padding:0}canvas{width:min(86vw,370px);display:block;filter:drop-shadow(0 9px 6px #4236211c)}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:22px auto}button[aria-pressed=true]{background:#12635d;color:white}#play{padding:12px 22px;border-radius:40px}p{font-size:14px;margin:4px;color:#54716c}@media(max-width:520px){nav{grid-template-columns:repeat(3,1fr)}}
-</style><main><h1>Professor</h1><p>Toque no professor ou escolha uma expressão.</p><button id=pet aria-label="Próxima expressão"><canvas></canvas></button><nav></nav><button id=play>▶ Ver sequência</button></main><script>
+
+#fallback{width:min(90vw,360px);aspect-ratio:360/300;overflow:hidden;margin:16px auto;border-radius:24px}
+#fallback img{display:block;width:426.66667%;max-width:none;animation:poses 15s steps(1,end) infinite}
+@keyframes poses{0%{transform:translate(-26.236979166666668%,-0%)}8.333333333333334%{transform:translate(-3.2552083333333335%,-0%)}16.666666666666668%{transform:translate(-26.236979166666668%,-32.32421875%)}25%{transform:translate(-50.130208333333336%,-0%)}33.333333333333336%{transform:translate(-73.56770833333334%,-0%)}41.666666666666664%{transform:translate(-3.2552083333333335%,-32.32421875%)}50%{transform:translate(-50.130208333333336%,-32.32421875%)}58.333333333333336%{transform:translate(-73.56770833333334%,-32.32421875%)}66.66666666666667%{transform:translate(-3.2552083333333335%,-64.6484375%)}75%{transform:translate(-26.236979166666668%,-64.6484375%)}83.33333333333333%{transform:translate(-50.130208333333336%,-64.6484375%)}91.66666666666667%{transform:translate(-73.56770833333334%,-64.6484375%)}}
+main:not(.ready)>:is(p,button,nav){display:none!important}
+.ready #fallback{display:none}
+@media(prefers-reduced-motion:reduce){#fallback img{animation:none;transform:translate(-26.24%,0)}}
+</style><main data-demo><h1>Professor</h1><div id="fallback"><img alt="Professor de pelúcia em doze poses" src="DATA"></div><p>Toque no professor ou escolha uma expressão.</p><button id=pet aria-label="Próxima expressão"><canvas></canvas></button><nav></nav><button id=play>▶ Ver sequência</button></main><script>
 MOTOR
-const actor=mount(document.querySelector('canvas'),'DATA')
+const pet=document.getElementById('pet'),play=document.getElementById('play')
+const actor=mount(document.querySelector('canvas'),document.querySelector('#fallback img').src)
 let index=0,timer
 const buttons='Aguardando Acenando Pensando Lendo Ensinando Ouvindo Trabalhando Descobrindo Celebrando Confuso Triste Dormindo'.split(' ').map((label,i)=>{
  const btn=document.createElement('button');btn.textContent=label;btn.onclick=()=>{stopShow();show(i)};document.querySelector('nav').append(btn);return btn
