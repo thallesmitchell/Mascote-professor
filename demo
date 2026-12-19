@@ -1,0 +1,16 @@
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Professor</title>
+<style>
+body{margin:0;background:#f6f3ec;color:#123d39;font:16px system-ui;text-align:center}main{max-width:680px;margin:auto;padding:24px 12px}h1{font:normal 38px Georgia;margin:8px}button{cursor:pointer;background:white;color:inherit;border:1px solid #dddcd3;border-radius:14px;font:500 14px system-ui;padding:13px 4px}#pet{background:none;border:0;padding:0}canvas{width:min(86vw,370px);display:block;filter:drop-shadow(0 9px 6px #4236211c)}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:22px auto}button[aria-pressed=true]{background:#12635d;color:white}#play{padding:12px 22px;border-radius:40px}p{font-size:14px;margin:4px;color:#54716c}@media(max-width:520px){nav{grid-template-columns:repeat(3,1fr)}}
+</style><main><h1>Professor</h1><p>Toque no professor ou escolha uma expressão.</p><button id=pet aria-label="Próxima expressão"><canvas></canvas></button><nav></nav><button id=play>▶ Ver sequência</button></main><script>
+MOTOR
+const actor=mount(document.querySelector('canvas'),'DATA')
+let index=0,timer
+const buttons='Aguardando Acenando Pensando Lendo Ensinando Ouvindo Trabalhando Descobrindo Celebrando Confuso Triste Dormindo'.split(' ').map((label,i)=>{
+ const btn=document.createElement('button');btn.textContent=label;btn.onclick=()=>{stopShow();show(i)};document.querySelector('nav').append(btn);return btn
+})
+function show(i){index=i;actor.set(states[i]);buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))}
+function stopShow(){clearInterval(timer);timer=null;play.textContent='▶ Ver sequência'}
+pet.onclick=()=>{stopShow();show((index+1)%12)}
+play.onclick=()=>{if(timer)return stopShow();play.textContent='Ⅱ Pausar sequência';show((index+1)%12);timer=setInterval(()=>show((index+1)%12),2600)}
+show(1)
+</script></html>
