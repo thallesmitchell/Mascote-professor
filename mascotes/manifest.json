@@ -1,0 +1,175 @@
+{
+  "width": 512,
+  "height": 512,
+  "fallback": "idle",
+  "items": [
+    {
+      "id": "idle",
+      "label": "Aguardando",
+      "use": "Avatar neutro e conversa sem ação pendente",
+      "file": "poses/idle.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/idle.png"
+    },
+    {
+      "id": "welcome",
+      "label": "Boas-vindas",
+      "use": "Início, ao lado da saudação e de Perguntar à sala",
+      "file": "poses/welcome.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/welcome.png"
+    },
+    {
+      "id": "thinking",
+      "label": "Pensando",
+      "use": "Pergunta enviada, enquanto prepara a resposta",
+      "file": "poses/thinking.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/thinking.png"
+    },
+    {
+      "id": "reading",
+      "label": "Estudando",
+      "use": "Adicionar perfil durante a análise, cabeçalho de Minhas fichas e apoio em Nova ficha",
+      "file": "poses/reading.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/reading.png"
+    },
+    {
+      "id": "teaching",
+      "label": "Ensinando",
+      "use": "Resposta explicativa do Professor sobre um princípio",
+      "file": "poses/teaching.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/teaching.png"
+    },
+    {
+      "id": "listening",
+      "label": "Ouvindo",
+      "use": "Campo de pergunta ativo, antes do envio",
+      "file": "poses/listening.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/listening.png"
+    },
+    {
+      "id": "working",
+      "label": "Trabalhando",
+      "use": "Processamento de vídeos ou geração do dossiê em segundo plano",
+      "file": "poses/working.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/working.png"
+    },
+    {
+      "id": "idea",
+      "label": "Descoberta",
+      "use": "Estudo do vídeo, chamada O que modelar",
+      "file": "poses/idea.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/idea.png"
+    },
+    {
+      "id": "success",
+      "label": "Comemorando",
+      "use": "Confirmação breve depois de marcar como aplicada",
+      "file": "poses/success.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/success.png"
+    },
+    {
+      "id": "confused",
+      "label": "Em dúvida",
+      "use": "Perfil ambíguo ou pergunta que requer mais contexto",
+      "file": "poses/confused.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/confused.png"
+    },
+    {
+      "id": "sad",
+      "label": "Falha",
+      "use": "Erro real de importação, junto à ação Tentar novamente",
+      "file": "poses/sad.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/sad.png"
+    },
+    {
+      "id": "sleeping",
+      "label": "Em pausa",
+      "use": "Sessão pausada intencionalmente",
+      "file": "poses/sleeping.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/sleeping.png"
+    },
+    {
+      "id": "search",
+      "label": "Pesquisa",
+      "use": "Busca no acervo sem resultado, junto aos filtros",
+      "file": "poses/search.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/search.png"
+    },
+    {
+      "id": "compare",
+      "label": "Comparação",
+      "use": "Comparar perfis, seleção de dois criadores",
+      "file": "poses/compare.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/compare.png"
+    },
+    {
+      "id": "writing",
+      "label": "Anotação",
+      "use": "Alternativa para edição de notas ou preenchimento de uma ficha",
+      "file": "poses/writing.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/writing.png"
+    },
+    {
+      "id": "applied",
+      "label": "Aplicada",
+      "use": "Resumo de fichas aplicadas após confirmação",
+      "file": "poses/applied.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/applied.png"
+    },
+    {
+      "id": "trail",
+      "label": "Trilha",
+      "use": "Criação de uma trilha ou orientação do próximo passo",
+      "file": "poses/trail.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/trail.png"
+    },
+    {
+      "id": "question",
+      "label": "Perguntar à sala",
+      "use": "Estado inicial do chat, acima das sugestões de perguntas",
+      "file": "poses/question.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/question.png"
+    },
+    {
+      "id": "video",
+      "label": "Vídeo",
+      "use": "Continuar estudando quando não houver miniatura disponível",
+      "file": "poses/video.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/video.png"
+    },
+    {
+      "id": "empty",
+      "label": "Acervo vazio",
+      "use": "Primeiro acesso sem perfis, junto a Adicionar perfil",
+      "file": "poses/empty.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/empty.png"
+    },
+    {
+      "id": "chat",
+      "label": "Conversa",
+      "use": "Convite para perguntar sobre a aula ou ver comentários",
+      "file": "poses/chat.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/chat.png"
+    },
+    {
+      "id": "dossier",
+      "label": "Dossiê",
+      "use": "Apresentação do dossiê de um perfil já analisado",
+      "file": "poses/dossier.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/dossier.png"
+    },
+    {
+      "id": "saved",
+      "label": "Ficha salva",
+      "use": "Confirmação de salvamento, antes da aplicação prática",
+      "file": "poses/saved.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/saved.png"
+    },
+    {
+      "id": "milestone",
+      "label": "Conquista",
+      "use": "Conclusão de uma trilha inteira",
+      "file": "poses/milestone.png",
+      "url": "https://raw.githubusercontent.com/thallesmitchell/Mascote-professor/main/mascotes/poses/milestone.png"
+    }
+  ]
+}
